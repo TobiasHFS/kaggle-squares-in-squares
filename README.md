@@ -1,8 +1,10 @@
 # Kaggle Squares in Squares
 
-Geometry checks and constructive generators for the Kaggle Squares in Squares competition. The task is to pack unit squares into a larger square. A registry keeps the best valid packing found for each size.
+How small can a square be and still fit a given number of unit squares? These Kaggle experiments generate layouts, check the geometry and keep the best valid packing for each size.
 
-Implemented: collision checks, high-precision boundary checks, grid and tilted-block constructions, strip generators, persistence and CSV import/export. The continuous optimiser and submission client are still planned. Some generators use grid fallbacks, including parts of the historically named `literature_optima` module.
+I tried this competition in my spare time. Codex and Google Antigravity helped write and revise much of the code.
+
+Implemented: collision checks, high-precision boundary checks, grid and tilted-block constructions, strip generators, persistence and CSV import/export. The experimental contact solver in `optimization/` refines candidate layouts. The submission client is still planned. Some generators use grid fallbacks, including parts of the historically named `literature_optima` module.
 
 Use Python 3.12 or newer:
 
@@ -14,7 +16,3 @@ python -m pytest tests/unit
 The broader test suite is under `tests/`. MIT licensed.
 
 Set `RUN_TIMING_BENCHMARKS=1` to enforce the machine-speed threshold in the broader suite.
-
-## AI assistance
-
-This project was developed with heavy AI assistance. Codex and Google Antigravity are the main coding tools I use across these projects.
